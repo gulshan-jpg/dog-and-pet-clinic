@@ -1,0 +1,888 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dog &amp; Pet Clinic | Dr. Rahul Shendare - Multispeciality Veterinary Hospital, Warora</title>
+  <meta name="description" content="Dog &amp; Pet Clinic by Dr. Rahul Shendare (B.V.Sc. &amp; A.H., M.V.S.C. Gold Medalist) at Mahabank Colony Square, Anandwan, Warora. Open 10 AM - 9 PM all 7 days. Call 098229 44336.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('dpc_theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Shared Inline SVG Icon Sprite (Tabler-compatible 24x24 geometry) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="ic-phone" viewBox="0 0 24 24">
+      <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/>
+    </symbol>
+    <symbol id="ic-wa" viewBox="0 0 24 24">
+      <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/>
+      <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/>
+    </symbol>
+    <symbol id="ic-star-solid" viewBox="0 0 24 24">
+      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+    </symbol>
+    <symbol id="ic-pin" viewBox="0 0 24 24">
+      <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/>
+      <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z"/>
+    </symbol>
+    <symbol id="ic-clock" viewBox="0 0 24 24">
+      <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/>
+      <path d="M12 7v5l3 3"/>
+    </symbol>
+    <symbol id="ic-alert" viewBox="0 0 24 24">
+      <path d="M12 9v4"/>
+      <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z"/>
+      <path d="M12 16h.01"/>
+    </symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24">
+      <path d="M5 12l5 5l10 -10"/>
+    </symbol>
+    <symbol id="ic-stethoscope" viewBox="0 0 24 24">
+      <path d="M6 4h-1a2 2 0 0 0 -2 2v3.5h0a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1"/>
+      <path d="M8 15a6 6 0 1 0 12 0v-3"/>
+      <path d="M11 3v2"/>
+      <path d="M6 3v2"/>
+      <path d="M20 10m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/>
+    </symbol>
+    <symbol id="ic-heart" viewBox="0 0 24 24">
+      <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"/>
+    </symbol>
+    <symbol id="ic-shield" viewBox="0 0 24 24">
+      <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3"/>
+      <path d="M9 12l2 2l4 -4"/>
+    </symbol>
+    <symbol id="ic-syringe" viewBox="0 0 24 24">
+      <path d="M17 3l4 4"/>
+      <path d="M19 5l-4.5 4.5"/>
+      <path d="M11.5 6.5l6 6"/>
+      <path d="M16.5 11.5l-6.5 6.5h-4v-4l6.5 -6.5"/>
+      <path d="M7.5 12.5l1.5 1.5"/>
+      <path d="M10.5 9.5l1.5 1.5"/>
+      <path d="M3 21l3 -3"/>
+    </symbol>
+    <symbol id="ic-feather" viewBox="0 0 24 24">
+      <path d="M4 20l10 -10m0 -5v5h5m-9 -1v5h5m-9 -1v5h5m-5 -5l4 -4l4 -4"/>
+    </symbol>
+    <symbol id="ic-bug" viewBox="0 0 24 24">
+      <path d="M9 9v-1a3 3 0 0 1 6 0v1"/>
+      <path d="M8 9h8a6 6 0 0 1 1 3v3a5 5 0 0 1 -10 0v-3a6 6 0 0 1 1 -3"/>
+      <path d="M3 13l4 0"/>
+      <path d="M17 13l4 0"/>
+      <path d="M12 20l0 -6"/>
+      <path d="M4 19l3.35 -2"/>
+      <path d="M20 19l-3.35 -2"/>
+      <path d="M4 7l3.75 2.4"/>
+      <path d="M20 7l-3.75 2.4"/>
+    </symbol>
+    <symbol id="ic-sun" viewBox="0 0 24 24">
+      <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/>
+      <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"/>
+    </symbol>
+    <symbol id="ic-moon" viewBox="0 0 24 24">
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"/>
+    </symbol>
+    <symbol id="ic-menu" viewBox="0 0 24 24">
+      <path d="M4 6l16 0"/>
+      <path d="M4 12l16 0"/>
+      <path d="M4 18l16 0"/>
+    </symbol>
+    <symbol id="ic-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 5l0 14"/>
+      <path d="M18 11l-6 -6"/>
+      <path d="M6 11l6 -6"/>
+    </symbol>
+  </svg>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#main-content" class="brand-link" aria-label="Dog and Pet Clinic Home">
+        <!-- Simple geometric emblem inspired by clinic storefront circle & cross -->
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" fill="#164B8A"/>
+          <circle cx="20" cy="20" r="15.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.2"/>
+          <rect x="17" y="10" width="6" height="20" rx="2" fill="#FFFFFF"/>
+          <rect x="10" y="17" width="20" height="6" rx="2" fill="#FFFFFF"/>
+          <circle cx="20" cy="20" r="2.5" fill="#B94E0B"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">Dog <em>&amp;</em> Pet Clinic</span>
+          <span class="brand-sub">Your Pet Our Care</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#triage" class="nav-item">Book Visit</a>
+        <a href="#care" class="nav-item">Treatments</a>
+        <a href="#doctor" class="nav-item">Dr. Rahul</a>
+        <a href="#gallery" class="nav-item">Clinic Photos</a>
+        <a href="#reviews" class="nav-item">Reviews</a>
+        <a href="#location" class="nav-item">Location</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#ic-moon"></use></svg>
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#ic-sun"></use></svg>
+        </button>
+
+        <a href="tel:+919822944336" class="nav-call-btn">
+          <svg class="icon" aria-hidden="true"><use href="#ic-phone"></use></svg>
+          <span class="mono">098229 44336</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg class="icon" aria-hidden="true"><use href="#ic-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#triage">Quick Slot &amp; Emergency Triage</a>
+      <a href="#care">Treatments &amp; Diagnostics</a>
+      <a href="#doctor">Dr. Rahul Shendare</a>
+      <a href="#gallery">Inside the Clinic</a>
+      <a href="#reviews">Patient Reviews (4.6)</a>
+      <a href="#location">Directions &amp; Timings</a>
+      <a href="#faq">FAQs (English &amp; Marathi)</a>
+      <a href="tel:+919822944336">Call 098229 44336</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- 1. HERO SECTION (Asymmetric Split, Fits Initial Viewport) -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="status-row">
+            <span class="status-pill" id="clinicStatusPill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="clinicStatusText">Open today: 10 AM - 9 PM</span>
+            </span>
+            <span class="hero-eyebrow">Warora, Maharashtra</span>
+          </div>
+
+          <h1>Multispeciality Veterinary &amp; <span class="accent-word">Surgery Center</span></h1>
+
+          <p class="hero-sub">
+            Dr. Rahul Shendare, M.V.S.C. (Gold Medalist), leads advanced diagnostics, emergency surgery, and critical pet care at Mahabank Colony Square, Anandwan.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:+919822944336" class="btn btn-primary">
+              <svg class="icon" aria-hidden="true"><use href="#ic-phone"></use></svg>
+              Call 098229 44336
+            </a>
+            <a href="https://wa.me/919822944336?text=Hello%20Dr.%20Rahul%20Shendare%2C%20I%20would%20like%20to%20book%20a%20pet%20consultation%20at%20Dog%20and%20Pet%20Clinic%2C%20Warora." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+              <svg class="icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
+              Book on WhatsApp
+            </a>
+          </div>
+
+          <div class="hero-facts">
+            <div class="hero-fact">
+              <strong>
+                <svg class="icon-solid" aria-hidden="true"><use href="#ic-star-solid"></use></svg>
+                4.6 on Google
+              </strong>
+              <span>347 verified reviews across Chandrapur</span>
+            </div>
+            <div class="hero-fact">
+              <strong class="mono">10 AM - 9 PM</strong>
+              <span>Open all 7 days, plus urgent call support</span>
+            </div>
+            <div class="hero-fact">
+              <strong>All Companion Species</strong>
+              <span>Dogs, cats, rabbits, birds &amp; wildlife</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/golden-retriever-exam.jpg" width="1200" height="793" alt="Dr. Rahul Shendare examining a calm Golden Retriever on the clinic consultation table in Warora">
+            <div class="hero-caption">
+              <span><strong>Dr. Rahul Shendare</strong> in consultation room, Warora</span>
+              <a href="https://maps.app.goo.gl/AQsz2SGdGPoWCa456" target="_blank" rel="noopener noreferrer">View on Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. QUICK TRIAGE & URGENT CARE STRIP -->
+    <section class="triage-sec" id="triage">
+      <div class="wrap triage-layout">
+        <div class="triage-card">
+          <div>
+            <h2>Tell us what your pet needs today</h2>
+            <p class="triage-sub">Select a symptom or service to pre-fill a direct WhatsApp message for Dr. Rahul's desk.</p>
+
+            <div class="triage-grid" id="triageGrid" role="group" aria-label="Select pet concern">
+              <button type="button" class="triage-tile" aria-pressed="false" data-concern="Parvo, vomiting, loose motion or gastro infection">
+                <svg class="icon" aria-hidden="true"><use href="#ic-stethoscope"></use></svg>
+                <span>Parvo &amp; Gastro</span>
+              </button>
+              <button type="button" class="triage-tile" aria-pressed="false" data-concern="Tick fever, high temperature or sudden weakness">
+                <svg class="icon" aria-hidden="true"><use href="#ic-bug"></use></svg>
+                <span>Tick Fever</span>
+              </button>
+              <button type="button" class="triage-tile" aria-pressed="false" data-concern="Injury, trauma or surgical evaluation">
+                <svg class="icon" aria-hidden="true"><use href="#ic-alert"></use></svg>
+                <span>Injury &amp; Surgery</span>
+              </button>
+              <button type="button" class="triage-tile" aria-pressed="false" data-concern="Cat or kitten consultation / feline surgery">
+                <svg class="icon" aria-hidden="true"><use href="#ic-heart"></use></svg>
+                <span>Cat &amp; Kitten Care</span>
+              </button>
+              <button type="button" class="triage-tile" aria-pressed="false" data-concern="Puppy checkup, deworming or vaccination">
+                <svg class="icon" aria-hidden="true"><use href="#ic-syringe"></use></svg>
+                <span>Vaccination</span>
+              </button>
+              <button type="button" class="triage-tile" aria-pressed="false" data-concern="Bird, rabbit, turtle or injured wildlife care">
+                <svg class="icon" aria-hidden="true"><use href="#ic-feather"></use></svg>
+                <span>Birds &amp; Exotics</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="triage-result" id="triageResult" aria-live="polite">
+            <div class="triage-picked">
+              <small>Ready for WhatsApp</small>
+              <strong id="triageSelectedText">Selected concern</strong>
+            </div>
+            <div class="triage-result-actions">
+              <button type="button" class="triage-reset" id="triageReset">Change</button>
+              <a href="https://wa.me/919822944336" target="_blank" rel="noopener noreferrer" class="btn btn-wa" id="triageSendLink">
+                <svg class="icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
+                Book on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="urgent-card" aria-label="Emergency and Critical Care Guidance">
+          <div class="urgent-head">
+            <div class="urgent-badge">
+              <svg class="icon" aria-hidden="true"><use href="#ic-alert"></use></svg>
+            </div>
+            <h2>Emergency &amp; Critical Care</h2>
+          </div>
+
+          <ul class="urgent-list">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg>
+              <span><strong>Heat stroke &amp; collapse:</strong> rapid IV fluid stabilization and critical monitoring.</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg>
+              <span><strong>Urgent feline &amp; canine surgery:</strong> lacerations, accidents, and life-saving surgical intervention.</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg>
+              <span><strong>Acute parvo &amp; distemper:</strong> structured intensive protocols rather than guesswork.</span>
+            </li>
+          </ul>
+
+          <div class="after-hours-note" id="afterHoursNote">
+            Clinic OPD hours are 10 AM - 9 PM IST. For critical emergencies after hours, call 098229 44336 directly before travelling.
+          </div>
+
+          <div class="urgent-actions">
+            <a href="tel:+919822944336" class="btn btn-amber">
+              <svg class="icon" aria-hidden="true"><use href="#ic-phone"></use></svg>
+              Call 098229 44336
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. MULTISPECIALITY CARE EXPLORER (Interactive Tabbed Panel) -->
+    <section class="care-sec" id="care">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Clinical Departments</span>
+          <h2 class="sec-title">Targeted diagnostics across every species we treat</h2>
+          <p class="sec-sub">Pet parents travel from Warora, Bhadrawati, and Chandrapur because cases are diagnosed accurately before medication begins.</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Clinical Specialties">
+          <button type="button" class="tab-btn" role="tab" id="tab-canine" aria-selected="true" aria-controls="panel-canine">Canine Medicine</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-feline" aria-selected="false" aria-controls="panel-feline">Feline &amp; Cat Surgery</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-infectious" aria-selected="false" aria-controls="panel-infectious">Parvo, Distemper &amp; Tick Fever</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-critical" aria-selected="false" aria-controls="panel-critical">ICU &amp; IV Stabilization</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-exotic" aria-selected="false" aria-controls="panel-exotic">Birds, Turtles &amp; Wildlife</button>
+        </div>
+
+        <!-- Panel 1: Canine Medicine -->
+        <div class="care-panel active" role="tabpanel" id="panel-canine" aria-labelledby="tab-canine">
+          <div class="care-media">
+            <img src="assets/team-german-shepherd.jpg" width="1200" height="1043" alt="Clinic staff with German Shepherd in front of stocked veterinary pharmacy shelves">
+          </div>
+          <div class="care-body">
+            <div>
+              <h3>Complete Dog Healthcare &amp; In-House Pharmacy</h3>
+              <p>From routine deworming and puppy immunizations to stubborn allergy workups and geriatric joint support, dogs receive complete diagnosis and prescription dispensing under one roof.</p>
+              <ul class="care-points">
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Skin allergy &amp; coat infection care</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Core &amp; annual vaccinations</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Ear infections &amp; dental hygiene</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Stocked veterinary pharmacy</li>
+              </ul>
+            </div>
+            <div class="care-foot">
+              <span class="care-note">Walk-ins welcome daily 10 AM - 9 PM</span>
+              <a href="https://wa.me/919822944336?text=Hello%20Dog%20%26%20Pet%20Clinic%2C%20I%20need%20a%20consultation%20for%20my%20dog." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+                <svg class="icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
+                Book on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Feline & Cat Surgery -->
+        <div class="care-panel" role="tabpanel" id="panel-feline" aria-labelledby="tab-feline">
+          <div class="care-media">
+            <img src="assets/kitten-exam.jpg" width="1200" height="830" alt="Veterinarian in blue gloves examining a fluffy brown Persian kitten">
+          </div>
+          <div class="care-body">
+            <div>
+              <h3>Dedicated Feline Medicine &amp; Cat Surgery</h3>
+              <p>Recognized across Chandrapur district for handling delicate feline cases and complex cat surgeries that many clinics hesitate to accept, with calm low-stress handling for kittens and adult cats.</p>
+              <ul class="care-points">
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Soft-tissue &amp; facial cat surgery</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Feline spay &amp; neuter procedures</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Kitten nutrition &amp; immunization</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Post-op wound &amp; cone recovery care</li>
+              </ul>
+            </div>
+            <div class="care-foot">
+              <span class="care-note">Calm handling for indoor &amp; rescue cats</span>
+              <a href="https://wa.me/919822944336?text=Hello%20Dog%20%26%20Pet%20Clinic%2C%20I%20need%20cat%20consultation%20or%20feline%20surgical%20care." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+                <svg class="icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
+                Book on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Parvo, Distemper & Tick Fever -->
+        <div class="care-panel" role="tabpanel" id="panel-infectious" aria-labelledby="tab-infectious">
+          <div class="care-media">
+            <img src="assets/labrador-puppy.jpg" width="1200" height="1200" alt="Cream Labrador puppy sitting calmly on the clinic examination table">
+          </div>
+          <div class="care-body">
+            <div>
+              <h3>Parvo, Distemper, Gastro &amp; Tick Fever Protocols</h3>
+              <p>Lethargy, blood in stool, appetite loss, or persistent fever requires prompt differential diagnostics. We isolate and treat viral enteritis, canine distemper, and tick-borne blood infections systematically.</p>
+              <ul class="care-points">
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Parvovirus recovery &amp; hydration</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Tick fever diagnostics &amp; therapy</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Canine distemper supportive care</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Severe gastroenteritis management</li>
+              </ul>
+            </div>
+            <div class="care-foot">
+              <span class="care-note">Bring previous test reports if already seen elsewhere</span>
+              <a href="https://wa.me/919822944336?text=Hello%20Dog%20%26%20Pet%20Clinic%2C%20my%20pet%20has%20symptoms%20of%20parvo%2C%20gastro%20or%20tick%20fever." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+                <svg class="icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
+                Book on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 4: ICU & IV Stabilization -->
+        <div class="care-panel" role="tabpanel" id="panel-critical" aria-labelledby="tab-critical">
+          <div class="care-media">
+            <img src="assets/clinic-entrance-door.jpg" width="1080" height="1920" alt="Black dog with IV cannula bandages outside Dog and Pet Clinic frosted entrance door">
+          </div>
+          <div class="care-body">
+            <div>
+              <h3>Intensive Care, Heat Stroke &amp; Trauma Stabilization</h3>
+              <p>Vidarbha summers and sudden accidents leave zero margin for delay. Our clinical desk stabilizes dehydrated, septic, or heat-stricken patients immediately with intravenous lines and targeted critical medicines.</p>
+              <ul class="care-points">
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> IV cannulation &amp; fluid therapy</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Summer heat stroke stabilization</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> In-house surgical theatre readiness</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Continuous recovery follow-up</li>
+              </ul>
+            </div>
+            <div class="care-foot">
+              <span class="care-note">Call ahead when bringing a critical pet</span>
+              <a href="tel:+919822944336" class="btn btn-primary">
+                <svg class="icon" aria-hidden="true"><use href="#ic-phone"></use></svg>
+                Call 098229 44336
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 5: Birds, Turtles & Wildlife -->
+        <div class="care-panel" role="tabpanel" id="panel-exotic" aria-labelledby="tab-exotic">
+          <div class="care-media">
+            <img src="assets/parrots-exam.jpg" width="1200" height="675" alt="Dr. Rahul Shendare in purple scrubs holding two green parrots during avian checkup">
+          </div>
+          <div class="care-body">
+            <div>
+              <h3>Avian, Rabbit, Exotic Pet &amp; Free Wildlife Treatment</h3>
+              <p>Beyond dogs and cats, Dr. Rahul regularly treats rabbits, pet birds, and freshwater turtles. Injured wild animals and birds brought in by good Samaritans receive compassionate treatment free of charge.</p>
+              <ul class="care-points">
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Pet bird &amp; parrot health checks</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Rabbit digestive &amp; dental care</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Freshwater turtle shell &amp; skin care</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#ic-check"></use></svg> Free aid for rescued wildlife</li>
+              </ul>
+            </div>
+            <div class="care-foot">
+              <span class="care-note">Call before transporting wild birds or rescues</span>
+              <a href="https://wa.me/919822944336?text=Hello%20Dog%20%26%20Pet%20Clinic%2C%20I%20would%20like%20help%20for%20a%20bird%2C%20rabbit%2C%20turtle%20or%20rescued%20animal." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+                <svg class="icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
+                Book on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MEET DR. RAHUL SHENDARE -->
+    <section class="doctor-sec" id="doctor">
+      <div class="wrap doctor-grid">
+        <div class="doctor-portrait-wrap">
+          <div class="doctor-frame">
+            <img src="assets/dr-rahul-puppy.jpg" width="1200" height="2133" alt="Dr. Rahul Shendare wearing a stethoscope and exam gloves while holding a golden puppy">
+          </div>
+          <p class="doctor-caption">Dr. Rahul Shendare examining a young Golden Retriever puppy at the Warora clinic.</p>
+        </div>
+
+        <div class="doctor-content">
+          <div class="doctor-header">
+            <h2>Dr. Rahul Shendare</h2>
+            <p class="doctor-cred">B.V.Sc. &amp; A.H., M.V.S.C. (Gold Medalist) | Veterinary Physician &amp; Surgeon</p>
+          </div>
+
+          <p class="doctor-bio">
+            Pet parents across Warora, Anandwan, and Chandrapur district trust Dr. Rahul Shendare for clear diagnosis and surgical skill when routine clinics run out of answers. Whether stabilizing a heat-stroke critical dog, performing late-night trauma surgery on a cat, or treating a rescued bird, every patient is examined patiently and explained clearly to the family.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar">
+              <h3>Diagnostics before guesswork</h3>
+              <p>Pinpointing tick fever, viral enteritis, or organ stress early avoids repeated ineffective prescriptions.</p>
+            </div>
+            <div class="pillar">
+              <h3>In-house surgical theatre</h3>
+              <p>Soft-tissue, feline, and emergency operations performed directly at the clinic without referring families out of town.</p>
+            </div>
+            <div class="pillar">
+              <h3>Transparent guidance</h3>
+              <p>Treatment options, medication plans, and care instructions explained in plain English and Marathi.</p>
+            </div>
+            <div class="pillar">
+              <h3>Free wildlife compassion</h3>
+              <p>Dedicated community commitment offering free emergency treatment for injured local wildlife.</p>
+            </div>
+          </div>
+
+          <div class="doctor-actions">
+            <a href="tel:+919822944336" class="btn btn-primary">
+              <svg class="icon" aria-hidden="true"><use href="#ic-phone"></use></svg>
+              Call 098229 44336
+            </a>
+            <a href="https://wa.me/919822944336?text=Hello%20Dr.%20Rahul%20Shendare%2C%20I%20would%20like%20to%20consult%20about%20my%20pet." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+              <svg class="icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
+              Book on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INSIDE DOG & PET CLINIC (6-Photo Asymmetric Bento Grid + Lightbox) -->
+    <section class="gallery-sec" id="gallery">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title">Inside Dog &amp; Pet Clinic, Warora</h2>
+          <p class="sec-sub">Real clinic photos from our Google Maps patient gallery. Click any photo to view full size.</p>
+        </div>
+
+        <div class="bento-gallery">
+          <figure class="gallery-tile tile-tall">
+            <button type="button" class="gallery-btn" data-lightbox-src="assets/clinic-entrance-door.jpg" data-lightbox-caption="Storefront entrance with the frosted Dog and Pet Clinic emblem and critical IV fluid care">
+              <img src="assets/clinic-entrance-door.jpg" width="1080" height="1920" alt="Black dog with IV cannula bandages outside Dog and Pet Clinic glass door">
+            </button>
+            <figcaption>Clinic entrance and critical IV recovery</figcaption>
+          </figure>
+
+          <figure class="gallery-tile tile-wide">
+            <button type="button" class="gallery-btn" data-lightbox-src="assets/clinic-sign-rottweiler.jpg" data-lightbox-caption="Rottweiler puppy checkup inside the consultation room with pharmacy shelves behind">
+              <img src="assets/clinic-sign-rottweiler.jpg" width="1200" height="871" alt="Clinic staff holding Dog and Pet Clinic signboard with a Rottweiler puppy">
+            </button>
+            <figcaption>Rottweiler puppy checkup in consultation room</figcaption>
+          </figure>
+
+          <figure class="gallery-tile tile-std">
+            <button type="button" class="gallery-btn" data-lightbox-src="assets/exotic-turtle.jpg" data-lightbox-caption="Red-Eared Slider freshwater turtle examined on the clinic table">
+              <img src="assets/exotic-turtle.jpg" width="1200" height="1200" alt="Red-Eared Slider turtle examined at Dog and Pet Clinic">
+            </button>
+            <figcaption>Exotic turtle examination</figcaption>
+          </figure>
+
+          <figure class="gallery-tile tile-med">
+            <button type="button" class="gallery-btn" data-lightbox-src="assets/white-terrier-sign.jpg" data-lightbox-caption="White terrier patient after consultation on the clinic exam table">
+              <img src="assets/white-terrier-sign.jpg" width="1200" height="900" alt="Staff member with happy white fluffy terrier on the examination table">
+            </button>
+            <figcaption>Terrier wellness &amp; coat check</figcaption>
+          </figure>
+
+          <figure class="gallery-tile tile-med">
+            <button type="button" class="gallery-btn" data-lightbox-src="assets/parrots-exam.jpg" data-lightbox-caption="Dr. Rahul Shendare examining two Indian Ringneck parrots in veterinary scrubs">
+              <img src="assets/parrots-exam.jpg" width="1200" height="675" alt="Dr. Rahul Shendare holding two green Indian Ringneck parrots">
+            </button>
+            <figcaption>Avian consultation with Ringneck parrots</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. VERIFIED GOOGLE REVIEWS -->
+    <section class="reviews-sec" id="reviews">
+      <div class="wrap">
+        <div class="reviews-top">
+          <div class="sec-head">
+            <h2 class="sec-title">What Chandrapur &amp; Warora pet parents say</h2>
+            <p class="sec-sub">Verbatim reviews published on Google Maps for Dog &amp; Pet Clinic.</p>
+          </div>
+
+          <a href="https://maps.app.goo.gl/AQsz2SGdGPoWCa456" target="_blank" rel="noopener noreferrer" class="rating-pill" aria-label="4.6 rating from 347 Google reviews">
+            <span class="rating-score">4.6</span>
+            <span class="rating-meta">
+              <span class="rating-stars" aria-hidden="true">
+                <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+                <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+                <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+                <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+                <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+              </span>
+              <span class="rating-count">347 Google reviews (304 five-star)</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="reviews-layout">
+          <article class="featured-review">
+            <div class="rating-stars" aria-label="5 out of 5 stars">
+              <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+              <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+              <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+              <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+              <svg class="icon-solid"><use href="#ic-star-solid"></use></svg>
+            </div>
+            <blockquote>
+              “He is the best feline and cat surgeon in Chandrapur. Dr. Rahul Sir carried out surgery at night 1:30 and saved our cat's life. Very humble, quick, and always ready for any emergency.”
+            </blockquote>
+            <div class="review-author">
+              <strong>Ganesh Tambaskar</strong>
+              <span>Google Review, Emergency Feline Surgery</span>
+            </div>
+          </article>
+
+          <div class="reviews-grid-4">
+            <article class="review-item">
+              <p>“Our dog suffered from tick fever and we reached many doctors in Chandrapur without relief. Dr. Rahul Sir excelled in advanced diagnostics and gave proper treatment.”</p>
+              <div class="review-author">
+                <strong>Gurudas Asutkar</strong>
+                <span>Google Review, Tick Fever Care</span>
+              </div>
+            </article>
+
+            <article class="review-item">
+              <p>“My pet dog became very serious due to heat stroke. Doctor was very responsive and gave emergency critical care treatment. Our pet got a new life.”</p>
+              <div class="review-author">
+                <strong>Mahesh Dharne</strong>
+                <span>Google Review, Heat Stroke Critical Care</span>
+              </div>
+            </article>
+
+            <article class="review-item">
+              <p>“Best clinic for cat surgery in Chandrapur. Must visit for best treatments. Reasonable price and emergency service.”</p>
+              <div class="review-author">
+                <strong>Shakil Shiekh</strong>
+                <span>Google Review, Cat Surgery</span>
+              </div>
+            </article>
+
+            <article class="review-item">
+              <p>“Doctor is very polite and helpful. They are ready for all kinds of emergencies at any time, day or night. Best services in Chandrapur district.”</p>
+              <div class="review-author">
+                <strong>Kishor Chopne</strong>
+                <span>Google Review, Emergency Care</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="reviews-footer">
+          <div class="topic-list" aria-label="Frequently mentioned review topics">
+            <span class="topic-tag">Surgeon (23)</span>
+            <span class="topic-tag">Gastro infection (12)</span>
+            <span class="topic-tag">Parvo recovery (6)</span>
+            <span class="topic-tag">Distemper recovery (6)</span>
+            <span class="topic-tag">Intensive care (5)</span>
+            <span class="topic-tag">Skin infection (4)</span>
+            <span class="topic-tag">Free wildlife aid (3)</span>
+          </div>
+          <a href="https://maps.app.goo.gl/AQsz2SGdGPoWCa456" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LOCATION, HOURS & DIRECTIONS -->
+    <section class="location-sec" id="location">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title">Visit Dog &amp; Pet Clinic, Anandwan, Warora</h2>
+          <p class="sec-sub">Located at Mahabank Colony Square near Anand Niketan College along Highway 353E.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-card">
+            <ul class="info-rows">
+              <li>
+                <div class="info-ic"><svg class="icon" aria-hidden="true"><use href="#ic-pin"></use></svg></div>
+                <div>
+                  <strong>Clinic Address</strong>
+                  <span>Mahabank Colony Square, Anandwan, Warora, District Chandrapur, Maharashtra 442907</span><br>
+                  <span class="mono">Plus Code: 7228+97 Warora, Maharashtra</span>
+                </div>
+              </li>
+              <li>
+                <div class="info-ic"><svg class="icon" aria-hidden="true"><use href="#ic-clock"></use></svg></div>
+                <div>
+                  <strong>Opening Hours (All 7 Days)</strong>
+                  <div class="hours-grid">
+                    <span>Mon - Thu: 10 AM - 9 PM</span>
+                    <span>Fri - Sun: 10 AM - 9 PM</span>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="info-ic"><svg class="icon" aria-hidden="true"><use href="#ic-phone"></use></svg></div>
+                <div>
+                  <strong>Appointments &amp; Emergency Call</strong>
+                  <a href="tel:+919822944336" class="mono">+91 98229 44336</a>
+                  <span> &middot; Call before coming for critical trauma or late-evening emergencies.</span>
+                </div>
+              </li>
+            </ul>
+
+            <div>
+              <p class="care-note" style="margin-bottom: 10px;">Pet families regularly visit from:</p>
+              <div class="town-chips">
+                <span>Warora</span>
+                <span>Anandwan</span>
+                <span>Bhadrawati</span>
+                <span>Chandrapur</span>
+                <span>Majri</span>
+                <span>Wani</span>
+                <span>Chimur</span>
+                <span>Hinganghat</span>
+              </div>
+            </div>
+
+            <div class="hero-actions" style="margin-bottom: 0;">
+              <a href="https://maps.app.goo.gl/AQsz2SGdGPoWCa456" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Open in Google Maps
+              </a>
+              <a href="https://wa.me/919822944336?text=Hello%20Dog%20%26%20Pet%20Clinic%2C%20please%20share%20directions%20to%20your%20Warora%20clinic." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+                <svg class="icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
+                Book on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="map-box" id="clinicMapBox">
+            <button type="button" class="map-placeholder" id="loadMapBtn">
+              <svg class="icon" aria-hidden="true"><use href="#ic-pin"></use></svg>
+              <strong>Dog &amp; Pet Clinic, Warora</strong>
+              <span>Mahabank Colony Square, Anandwan, Warora, Maharashtra 442907</span>
+              <em>Load interactive map</em>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. BILINGUAL FAQ (English & Marathi) -->
+    <section class="faq-sec" id="faq">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title">Common Questions</h2>
+          <p class="sec-sub">Practical details for pet parents in English and Marathi.</p>
+        </div>
+
+        <div class="faq-columns">
+          <div>
+            <h3 class="faq-col-title">In English</h3>
+            <div class="faq-list">
+              <details>
+                <summary>What are the clinic timings and is it open on Sunday?</summary>
+                <p>Dog &amp; Pet Clinic is open every day of the week, including Sunday, from 10:00 AM to 9:00 PM. Call +91 98229 44336 if your pet has an urgent emergency outside regular OPD hours.</p>
+              </details>
+              <details>
+                <summary>Does Dr. Rahul Shendare treat parvo, distemper, and tick fever?</summary>
+                <p>Yes. Advanced diagnosis and structured recovery protocols for parvovirus, canine distemper, severe gastroenteritis, and tick fever are core parts of the practice, supported by IV fluid stabilization and intensive care.</p>
+              </details>
+              <details>
+                <summary>Are surgeries and cat treatments done at the clinic?</summary>
+                <p>Yes. The clinic has its own surgery center handling canine and feline procedures, soft-tissue surgery, trauma repair, and routine spay or neuter operations.</p>
+              </details>
+              <details>
+                <summary>Do you treat cats, rabbits, birds, and injured wildlife?</summary>
+                <p>Yes. Along with dogs and cats, we examine rabbits, pet birds such as parrots, and freshwater turtles. Injured wild animals and birds are treated free of charge.</p>
+              </details>
+              <details>
+                <summary>How are consultation and surgical costs explained?</summary>
+                <p>Dr. Rahul examines your pet first and clearly explains any required diagnostic tests, medications, or surgical estimates before proceeding. You can also message +91 98229 44336 on WhatsApp with prior test reports.</p>
+              </details>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="faq-col-title">मराठीत माहिती</h3>
+            <div class="faq-list">
+              <details>
+                <summary>क्लिनिकची वेळ काय आहे आणि रविवारी सुरू असते का?</summary>
+                <p>डॉग अँड पेट क्लिनिक सोमवार ते रविवार आठवड्याचे सातही दिवस सकाळी १० ते रात्री ९ वाजेपर्यंत सुरू असते. तातडीच्या आपत्कालीन उपचारांसाठी कृपया +91 98229 44336 वर कॉल करा.</p>
+              </details>
+              <details>
+                <summary>क्लिनिक नेमके कुठे आहे?</summary>
+                <p>क्लिनिक महाबँक कॉलनी चौक, आनंदवन, वरोरा, जिल्हा चंद्रपूर, महाराष्ट्र ४४२९०७ येथे आनंद निकेतन कॉलेजजवळ स्थित आहे.</p>
+              </details>
+              <details>
+                <summary>येथे कुत्रे आणि मांजरांच्या शस्त्रक्रिया होतात का?</summary>
+                <p>होय. डॉ. राहुल शेंडारे (B.V.Sc. &amp; A.H., M.V.S.C. सुवर्णपदक विजेते) क्लिनिकमधील शस्त्रक्रिया कक्षात कुत्रे व मांजरांच्या आपत्कालीन व नियमित शस्त्रक्रिया करतात.</p>
+              </details>
+              <details>
+                <summary>पार्वो, टिक फीव्हर आणि गॅस्ट्रोवर उपचार मिळतात का?</summary>
+                <p>होय. पार्वोव्हायरस, डिस्टेंपर, टिक फीव्हर (गोचिड ताप), उष्माघात आणि गंभीर पोटाच्या संसर्गावर अचूक निदान आणि सलाईनसह इंटेन्सिव्ह केअर उपचार केले जातात.</p>
+              </details>
+              <details>
+                <summary>पक्षी, ससे आणि जखमी वन्यप्राण्यांवर उपचार होतात का?</summary>
+                <p>होय. कुत्रे व मांजरांसोबतच पाळीव पक्षी, ससे आणि कासव यांच्यावरही उपचार केले जातात. तसेच जखमी वन्यप्राण्यांना येथे मोफत उपचार दिले जातात.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-row">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+              <circle cx="20" cy="20" r="19" fill="#1E5DA8"/>
+              <rect x="17" y="10" width="6" height="20" rx="2" fill="#FFFFFF"/>
+              <rect x="10" y="17" width="20" height="6" rx="2" fill="#FFFFFF"/>
+              <circle cx="20" cy="20" r="2.5" fill="#EB8642"/>
+            </svg>
+            <span class="footer-brand-name">Dog &amp; Pet Clinic</span>
+          </div>
+          <p>Multispeciality veterinary medicine, advanced diagnostics, and surgical care by Dr. Rahul Shendare in Anandwan, Warora.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Departments</h3>
+          <ul>
+            <li><a href="#care">Canine &amp; Puppy Care</a></li>
+            <li><a href="#care">Feline &amp; Cat Surgery</a></li>
+            <li><a href="#care">Parvo &amp; Tick Fever</a></li>
+            <li><a href="#care">Critical &amp; IV Care</a></li>
+            <li><a href="#care">Birds, Exotics &amp; Wildlife</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Clinic Links</h3>
+          <ul>
+            <li><a href="#triage">Quick WhatsApp Triage</a></li>
+            <li><a href="#doctor">Dr. Rahul Shendare</a></li>
+            <li><a href="#gallery">Inside the Clinic</a></li>
+            <li><a href="#reviews">Google Reviews (4.6)</a></li>
+            <li><a href="#faq">FAQs (English &amp; Marathi)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact &amp; Hours</h3>
+          <ul>
+            <li>Mahabank Colony Square, Anandwan, Warora 442907</li>
+            <li class="mono">Open Daily: 10 AM - 9 PM</li>
+            <li><a href="tel:+919822944336" class="mono">+91 98229 44336</a></li>
+            <li><a href="https://maps.app.goo.gl/AQsz2SGdGPoWCa456" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Dog &amp; Pet Clinic, Warora &middot; Dr. Rahul Shendare (M.V.S.C. Gold Medalist)</span>
+        <span>Medical details on this page are for pet owner guidance and do not replace an in-person veterinary examination.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="sticky-bar" id="mobileStickyBar">
+    <a href="tel:+919822944336" class="sticky-call">
+      <strong><svg class="icon" aria-hidden="true"><use href="#ic-phone"></use></svg> Call 098229 44336</strong>
+      <small id="stickyCallSub">Open 10 AM - 9 PM daily</small>
+    </a>
+    <a href="https://wa.me/919822944336?text=Hello%20Dog%20%26%20Pet%20Clinic%2C%20I%20would%20like%20to%20book%20a%20visit." target="_blank" rel="noopener noreferrer" class="sticky-wa">
+      <strong><svg class="icon" aria-hidden="true"><use href="#ic-wa"></use></svg> Book on WhatsApp</strong>
+      <small>Quick slot &amp; guidance</small>
+    </a>
+  </div>
+
+  <!-- Scroll-to-Top Button (Observer-driven, zero scroll event listeners) -->
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#ic-arrow-up"></use></svg>
+  </button>
+
+  <!-- Accessible Photo Lightbox -->
+  <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photo view">&times;</button>
+      <div class="lightbox-img-wrap">
+        <img src="assets/clinic-entrance-door.jpg" alt="" id="lightboxImg">
+      </div>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
