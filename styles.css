@@ -334,8 +334,8 @@ svg.icon-solid {
 }
 
 .theme-toggle {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   border: 1px solid var(--border-strong);
   background: var(--bg-surface);
@@ -861,13 +861,15 @@ section {
 
 .triage-reset {
   background: none;
-  border: none;
-  color: var(--ink-muted);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  color: var(--ink-secondary);
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
-  text-decoration: underline;
-  padding: 6px 4px;
+  padding: 10px 16px;
+  min-height: 44px;
+  min-width: 44px;
 }
 
 .urgent-card {
@@ -967,6 +969,7 @@ section {
 }
 
 .tab-btn {
+  min-height: 44px;
   padding: 11px 18px;
   border-radius: var(--radius-pill);
   border: 1.5px solid var(--border-subtle);
@@ -1840,8 +1843,8 @@ section {
   position: fixed;
   right: 22px;
   bottom: 24px;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   border: 1px solid var(--border-strong);
   background: var(--bg-surface);
@@ -1909,8 +1912,8 @@ section {
   position: absolute;
   top: 12px;
   right: 12px;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   border: 1px solid var(--border-strong);
   background: var(--bg-surface);
