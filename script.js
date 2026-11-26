@@ -75,12 +75,7 @@
     if (!toggle) return;
 
     function getCurrentEffectiveTheme() {
-      var explicit = document.documentElement.getAttribute('data-theme');
-      if (explicit === 'dark' || explicit === 'light') return explicit;
-      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        return 'dark';
-      }
-      return 'light';
+      return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
     }
 
     function syncButtonLabel() {
@@ -98,7 +93,7 @@
       var next = getCurrentEffectiveTheme() === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
       try {
-        localStorage.setItem('dpc_theme', next);
+        localStorage.setItem('dpc_theme_v2', next);
       } catch (err) {
         // Ignore storage errors in private browsing
       }
@@ -276,29 +271,48 @@
     });
   }
 
-  /* ── 7. Lazy Interactive Google Map Embed ── */
+  /* ── 7. Lazy Interactive Google Map Modal ── */
   function setupMapLoader() {
-    var mapBox = document.getElementById('clinicMapBox');
     var loadBtn = document.getElementById('loadMapBtn');
-    if (!mapBox || !loadBtn) return;
+    var modal = document.getElementById('mapModal');
+    var frameWrap = document.getElementById('mapModalFrame');
+    var closeBtn = document.getElementById('mapModalClose');
+    if (!loadBtn || !modal || !frameWrap || !closeBtn) return;
 
-    loadBtn.addEventListener('click', function () {
-      var iframe = document.createElement('iframe');
-      iframe.title = 'Dog and Pet Clinic, Mahabank Colony Square, Anandwan, Warora, Maharashtra 442907';
-      iframe.loading = 'lazy';
-      iframe.referrerPolicy = 'no-referrer-when-downgrade';
-      iframe.src = CLINIC_EMBED_URL;
+    var mounted = false;
 
-      var bar = document.createElement('a');
-      bar.href = CLINIC_MAPS_SHARE;
-      bar.target = '_blank';
-      bar.rel = 'noopener noreferrer';
-      bar.className = 'map-bar';
-      bar.textContent = 'Open in Google Maps';
+    function openMapModal() {
+      if (!mounted) {
+        var iframe = document.createElement('iframe');
+        iframe.title = 'Dog and Pet Clinic, Mahabank Colony Square, Anandwan, Warora, Maharashtra 442907';
+        iframe.loading = 'lazy';
+        iframe.referrerPolicy = 'no-referrer-when-downgrade';
+        iframe.src = CLINIC_EMBED_URL;
+        frameWrap.appendChild(iframe);
+        mounted = true;
+      }
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      closeBtn.focus();
+    }
 
-      mapBox.innerHTML = '';
-      mapBox.appendChild(iframe);
-      mapBox.appendChild(bar);
+    function closeMapModal() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      loadBtn.focus();
+    }
+
+    loadBtn.addEventListener('click', openMapModal);
+    closeBtn.addEventListener('click', closeMapModal);
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) {
+        closeMapModal();
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('open')) {
+        closeMapModal();
+      }
     });
   }
 

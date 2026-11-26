@@ -8,10 +8,8 @@
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('dpc_theme');
-        if (saved === 'light' || saved === 'dark') {
-          document.documentElement.setAttribute('data-theme', saved);
-        }
+        var saved = localStorage.getItem('dpc_theme_v2');
+        document.documentElement.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
       } catch (e) {}
     })();
   </script>
@@ -725,7 +723,7 @@
               <svg class="icon" aria-hidden="true"><use href="#ic-pin"></use></svg>
               <strong>Dog &amp; Pet Clinic, Warora</strong>
               <span>Mahabank Colony Square, Anandwan, Warora, Maharashtra 442907</span>
-              <em>Load interactive map</em>
+              <em>Open interactive map</em>
             </button>
           </div>
         </div>
@@ -880,6 +878,21 @@
         <img src="assets/clinic-entrance-door.jpg" alt="" id="lightboxImg">
       </div>
       <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- Accessible Interactive Map Modal -->
+  <div class="lightbox-backdrop" id="mapModal" role="dialog" aria-modal="true" aria-labelledby="mapModalTitle" aria-hidden="true">
+    <div class="lightbox-dialog map-dialog">
+      <div class="map-modal-head">
+        <span id="mapModalTitle">Dog &amp; Pet Clinic, Mahabank Colony Square, Anandwan, Warora</span>
+        <button type="button" class="lightbox-close map-modal-close" id="mapModalClose" aria-label="Close map view">&times;</button>
+      </div>
+      <div class="map-modal-frame" id="mapModalFrame"></div>
+      <div class="lightbox-caption map-modal-foot">
+        <span>Plus Code: 7228+97 Warora, Maharashtra</span>
+        <a href="https://maps.app.goo.gl/AQsz2SGdGPoWCa456" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+      </div>
     </div>
   </div>
 
